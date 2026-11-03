@@ -1,0 +1,86 @@
+﻿# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+
+# ==============================
+# Virtual environments
+# ==============================
+.venv/
+venv/
+env/
+srnext_venv/
+
+# ==============================
+# IDE / OS
+# ==============================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Secrets / environment files
+# ==============================
+.env
+.env.*
+*.pem
+*.key
+
+# ==============================
+# Browser / session data
+# ==============================
+cookies/
+sessions/
+browser_profile/
+user_data/
+*.cookie
+*.cookies
+
+# ==============================
+# Private / raw datasets
+# ==============================
+phase1_master_2024.csv
+phase1_master_2024.xlsx
+candidate_accounts.csv
+
+# Never publish raw contact/profile exports
+*contact*
+*email*
+raw_data/
+private_data/
+
+# ==============================
+# Project working files
+# ==============================
+archive/
+backup/
+backups/
+temp/
+tmp/
+logs/
+*.log
+
+# ==============================
+# Intermediate outputs
+# ==============================
+*_backup.csv
+*_temp.csv
+*_tmp.csv
+*_in_sample.csv
+
+# ==============================
+# Keep public portfolio data
+# ==============================
+!data/
+!data/*.csv
+
+# ==============================
+# Excel temporary files
+# ==============================
+~$*.xlsx
+~$*.xls
